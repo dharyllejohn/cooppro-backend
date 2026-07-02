@@ -1,0 +1,407 @@
+/* =====================================
+   LARGE DEVICES
+===================================== */
+
+@media (max-width:1200px){
+
+.hero h1{
+    font-size:50px;
+}
+
+.cta h2{
+    font-size:40px;
+}
+
+}
+
+
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width:992px){
+
+.custom-navbar{
+
+    padding:15px;
+
+    background:white;
+
+}
+
+.navbar-nav{
+
+    margin-top:20px;
+
+    text-align:center;
+
+}
+
+.nav-item{
+
+    margin:10px 0;
+
+}
+
+.hero{
+
+    text-align:center;
+
+    padding-top:120px;
+    padding-bottom:80px;
+
+}
+
+.hero h1{
+
+    font-size:42px;
+
+}
+
+.hero p{
+
+    font-size:17px;
+
+}
+
+.hero-image{
+
+    margin-top:50px;
+
+    max-width:80%;
+
+}
+
+.stats{
+
+    margin-top:40px;
+
+    border-radius:15px;
+
+}
+
+.stats .col-md-3{
+
+    margin-bottom:25px;
+
+}
+
+#about{
+
+    text-align:center;
+
+}
+
+#about img{
+
+    margin-bottom:40px;
+
+}
+
+.service-card{
+
+    margin-bottom:30px;
+
+}
+
+.cta h2{
+
+    font-size:36px;
+
+}
+
+.footer{
+
+    text-align:center;
+
+}
+
+.footer .col-lg-4{
+
+    margin-bottom:40px;
+
+}
+
+}
+
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width:768px){
+
+.hero{
+
+    min-height:auto;
+
+}
+
+.hero h1{
+
+    font-size:34px;
+
+    line-height:1.3;
+
+}
+
+.hero p{
+
+    font-size:16px;
+
+}
+
+.btn-lg{
+
+    width:100%;
+
+    margin-bottom:15px;
+
+}
+
+.hero-image{
+
+    max-width:100%;
+
+}
+
+.stats{
+
+    padding:40px 20px;
+
+}
+
+.stats h2{
+
+    font-size:34px;
+
+}
+
+#about h2{
+
+    font-size:32px;
+
+}
+
+section{
+
+    overflow:hidden;
+
+}
+
+.service-card{
+
+    padding:35px 25px;
+
+}
+
+.service-card i{
+
+    font-size:48px;
+
+}
+
+.cta{
+
+    padding:70px 20px;
+
+}
+
+.cta h2{
+
+    font-size:30px;
+
+}
+
+.footer{
+
+    padding:60px 20px;
+
+}
+
+.footer ul{
+
+    padding:0;
+
+}
+
+}
+
+
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width:576px){
+
+.navbar-brand{
+
+    font-size:24px;
+
+}
+
+.hero{
+
+    padding-top:110px;
+
+}
+
+.hero h1{
+
+    font-size:28px;
+
+}
+
+.hero p{
+
+    font-size:15px;
+
+}
+
+.btn-primary,
+.btn-warning,
+.btn-outline-light{
+
+    width:100%;
+
+    margin-bottom:15px;
+
+    padding:14px;
+
+}
+
+.stats{
+
+    margin-top:20px;
+
+}
+
+.stats h2{
+
+    font-size:30px;
+
+}
+
+#about{
+
+    padding:70px 0;
+
+}
+
+#services{
+
+    padding:70px 0;
+
+}
+
+#about h2{
+
+    font-size:28px;
+
+}
+
+.service-card{
+
+    border-radius:15px;
+
+}
+
+.service-card h4{
+
+    font-size:22px;
+
+}
+
+.service-card p{
+
+    font-size:15px;
+
+}
+
+.cta h2{
+
+    font-size:26px;
+
+}
+
+.cta p{
+
+    font-size:15px;
+
+}
+
+.footer h3{
+
+    font-size:28px;
+
+}
+
+.footer h5{
+
+    margin-top:20px;
+
+}
+
+}
+
+
+
+/* =====================================
+   EXTRA SMALL DEVICES
+===================================== */
+
+@media (max-width:380px){
+
+.hero h1{
+
+    font-size:24px;
+
+}
+
+.hero p{
+
+    font-size:14px;
+
+}
+
+.navbar-brand{
+
+    font-size:22px;
+
+}
+
+.btn-primary,
+.btn-warning{
+
+    font-size:15px;
+
+}
+
+.stats h2{
+
+    font-size:26px;
+
+}
+
+.service-card{
+
+    padding:25px 20px;
+
+}
+
+.cta h2{
+
+    font-size:22px;
+
+}
+
+.footer{
+
+    font-size:14px;
+
+}
+
+}
